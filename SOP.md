@@ -55,7 +55,7 @@ The validator checks that:
 ## Troubleshooting
 
 - **Python is not recognized:** On Windows, try `py` in place of `python`.
-- **File not found:** Confirm the CSV file exists adn that the path is correct relative to the project folder.
+- **File not found:** Confirm the CSV file exists and that the path is correct relative to the project folder.
 - **Validation failed:** Use the row number and field named in each message to find what needs correction.
 
 The validator reports problems but does not change the CSV file.
