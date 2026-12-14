@@ -42,3 +42,22 @@ python validate_csv.py sample_data/invalid_inventory.csv
 ```
 
 The script reports whether the file passed validation. If it finds problems, it lists them with their row numbers. It does not change the CSV file.
+
+## Example Output
+
+For a valid file:
+
+```text
+Validation passed: sample_data/valid_inventory.csv
+```
+
+For a file with problems:
+
+```text
+Validation failed for sample_data/invalid_inventory.csv:
+- Row 3: item_name cannot be blank.
+- Row 4: quantity cannot be negative.
+- Row 5: duplicate sku 'A200'.
+- Row 6: quantity must be a whole number.
+- Row 7: unit_price must be zero or greater.
+```
