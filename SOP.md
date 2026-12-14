@@ -18,7 +18,7 @@ The person running the validator provides the CSV file, reviews any reported pro
 
 - Python 3 is installed.
 - The `csv-validator` project folder is open in VS Code.
-- the inventory CSV file is saved and its location is known.
+- The inventory CSV file is saved and its location is known.
 
 ## Procedure
 
